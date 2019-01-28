@@ -19,8 +19,8 @@
 * [(2) Rechargeable AA batteries for H2n](https://smile.amazon.com/Panasonic-BK-3MCCA8BA-eneloop-Pre-Charged-Rechargeable/dp/B00JHKSN5I)
 
 ## Media (two per kit for swapping media)
-* [(2) USB thumb drive for PVR](https://smile.amazon.com/dp/B00DYQYITG)
-* [(2) SD card for Zoom](https://smile.amazon.com/dp/B0143RTB1E)
+* [(2) USB thumb drive for PVR](https://smile.amazon.com/dp/B00DYQYITG) *consider [USB A to C drive](https://www.amazon.com/gp/product/B010HWCEHM) for ease of use with new MacBooks*
+* [(2) SD card for Zoom](https://smile.amazon.com/dp/B0143RTB1E) *note* **32GB max** The Zoom recorder can only use sd cards 32GB or less.
 
 ## Alternate cables/dongles
 * [HDMI to mini display port cable](https://smile.amazon.com/gp/product/B0134V29UA)
